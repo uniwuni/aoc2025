@@ -24,8 +24,8 @@ fn compute(ranges: Vec<(u64, u64)>, numbers: Vec<u64>) -> (u64, u64) {
             Ok(_) => count += 1,
             Err(index) => {
                 if *index > 0 {
-                    let (lower, higher) = ranges[index-1];
-                    if lower <= n && n <= higher {
+                    let (_, higher) = ranges[index-1];
+                    if n <= higher {
                         //println!("{}",n);
                         count += 1;
                     }
