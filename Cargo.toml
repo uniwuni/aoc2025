@@ -5,6 +5,7 @@ edition = "2024"
 
 [dependencies]
 ilog="1.0.1"
+itertools="0.14.0"
 [[bin]]
 name = "day1"
 path = "src/day1.rs"
@@ -26,3 +27,6 @@ path = "src/day6.rs"
 [[bin]]
 name = "day7"
 path = "src/day7.rs"
+[[bin]]
+name = "day8"
+path = "src/day8.rs"
